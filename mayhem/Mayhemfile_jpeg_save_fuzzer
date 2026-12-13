@@ -1,0 +1,11 @@
+project: savantenvs/rpicam-apps
+target: jpeg-save-fuzzer
+
+cmds:
+  - cmd: /mayhem/build/bin/jpeg_save_fuzzer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/jpeg-save-fuzzer/testsuite

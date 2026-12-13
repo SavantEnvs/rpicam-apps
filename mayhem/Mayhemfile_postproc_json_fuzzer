@@ -1,0 +1,11 @@
+project: savantenvs/rpicam-apps
+target: postproc-json-fuzzer
+
+cmds:
+  - cmd: /mayhem/build/bin/postproc_json_fuzzer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/postproc-json-fuzzer/testsuite

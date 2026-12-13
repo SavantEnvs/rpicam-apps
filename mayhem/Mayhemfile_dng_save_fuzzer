@@ -1,0 +1,11 @@
+project: savantenvs/rpicam-apps
+target: dng-save-fuzzer
+
+cmds:
+  - cmd: /mayhem/build/bin/dng_save_fuzzer
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dng-save-fuzzer/testsuite
